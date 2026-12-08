@@ -1,0 +1,43 @@
+{
+  "version": "v2",
+  "now": 200,
+  "max_age": 30,
+  "benches": [
+    {
+      "id": "other",
+      "versions": [
+        "v1"
+      ],
+      "reported": 199,
+      "running": 0,
+      "pending": 0
+    },
+    {
+      "id": "old",
+      "versions": [
+        "v2"
+      ],
+      "reported": 160,
+      "running": 0,
+      "pending": 0
+    },
+    {
+      "id": "busy",
+      "versions": [
+        "v2"
+      ],
+      "reported": 199,
+      "running": 2,
+      "pending": 1
+    },
+    {
+      "id": "ready",
+      "versions": [
+        "v2"
+      ],
+      "reported": 192,
+      "running": 1,
+      "pending": 0
+    }
+  ]
+}

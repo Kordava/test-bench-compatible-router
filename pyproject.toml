@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "test-bench-compatible-router"
+description = "Test Bench Compatible Router"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+test-bench-compatible-router = "test_bench_compatible_router:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["test_bench_compatible_router"]
